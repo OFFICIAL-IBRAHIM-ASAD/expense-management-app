@@ -1,0 +1,23 @@
+package com.expensemanager.app.vo;
+
+import jakarta.validation.constraints.NotNull;
+import lombok.Data;
+
+import java.io.Serializable;
+
+@Data
+public class CurrenciesVO implements Serializable {
+    private static final long serialVersionUID = 1L;
+
+    @NotNull(message = "code can not null")
+    private String code;
+
+    @NotNull(message = "name can not null")
+    private String name;
+
+    private String symbol;
+
+    @NotNull(message = "decimalPlaces can not null")
+    private Integer decimalPlaces;
+
+}
